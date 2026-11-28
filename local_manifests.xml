@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Remotes -->
+  <remote name="gtajisan"
+          fetch="https://github.com/Gtajisan"
+          clone-depth="1" />
+
+  <!-- Device Tree (Lunaris-AOSP 16.2 Bringup) -->
+  <project path="device/xiaomi/stone" name="device_xiaomi_stone" remote="gtajisan" revision="lunaris-16.2" />
+
+  <!-- Kernel (Android 17 / 5.4.305) -->
+  <project path="kernel/xiaomi/stone" name="kernel_xiaomi_stone" remote="gtajisan" revision="17" />
+
+  <!-- Common Xiaomi Hardware Tree -->
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="gtajisan" revision="lineage-23.2" />
+
+  <!-- Vendor -->
+  <project path="vendor/xiaomi/stone" name="vendor_xiaomi_stone" remote="gtajisan" revision="16.2" />
+
+  <!-- Viper -->
+  <project path="packages/apps/ViPER4AndroidFX" name="packages_apps_ViPER4AndroidFX" remote="gtajisan" revision="v4a" />
+
+  <!-- Dolby -->
+  <project path="hardware/dolby" name="hardware_dolby" remote="gtajisan" revision="sony-1.0" />
+
+  <!-- Datura -->
+  <project path="prebuilts/calyx/datura" name="prebuilts_calyx_datura" remote="gtajisan" revision="15-qpr2" />
+
+  <!-- Keys -->
+  <project path="vendor/lineage-priv/keys" name="vendor_lineage-priv_keys" remote="gtajisan" revision="16.2" />
+
+</manifest>
